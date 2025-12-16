@@ -1,9 +1,17 @@
 # BOTS
-How to use this safely
-Dependencies: Ensure you have the required libraries installed:
-Bash
-pip install pyTelegramBotAPI gspread google-auth
 
-Run:
-Bash
+## How to use 
+
+### Dependencies
+
+Ensure you have the required libraries installed:
+
+```bash
+pip install pyTelegramBotAPI gspread google-auth
+```
+
+### Run
+
+```bash
 python your_script_name.py
+```
