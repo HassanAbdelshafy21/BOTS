@@ -28,6 +28,7 @@ AUTHORIZED_USERS = {
     710385116: "Rehab",
     668800275: "Nada",
     7781124459: "Khateb",
+    755779433: "Karen"
 }
 
 bot = telebot.TeleBot(API_TOKEN)
