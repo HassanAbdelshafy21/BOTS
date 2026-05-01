@@ -1,0 +1,14 @@
+{
+  "type": "service_account",
+  "project_id": "oop-bot-479910",
+  "private_key_id": "771db234721a3d1d904eb812bdafad0df3d35226",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQCh8D1Qyn0ZumQ9\nDFvHb+wi13cdACPIQCuo9PKFFZsp3Dy1O7Ss2shss846zL+2o8tNm9/d/kROYnGC\nOth0ut7OtW7wcEEoeTdwfKTjXypraeTsBD41ll344NtNMzQ3lDEo2Bg+dATclJ6s\nS2RLe/kATFgSluyOzdKpx6JauNZk5b2yhKUvc6MYtAu0i+6zfvklpMOMxp33jfPV\n6Zh9ruI0vCIwFxSarDeu8z5uZWgDEdXs8GZ8JUl8D+CWLdzZ8eztB9Zi9eVkA/Qb\nHX0HRiDJmip+C9uEmi5d2mdVKwJF4T8fUx1xmBpDxloZ2jCST7Lb+Y3UpMZ5NVAZ\n759zjNIdAgMBAAECggEASULXaoKBAC+8A4ZgyyROTyDtSVhz17d4SRKv2ReCP/jc\nGh2tynmcLNlXlnBk1yrY4f5/0/2hR1jwAzu+C2kzPY8FZo9SWw4jz6cELb0zAq9A\nmqn8vt+NGfgYHp/oorBPYSwKI873GBfAhTACasfmSYVAXwCaeqyQ/rBLOgHfNHun\nCATLZhnPiros0Uyj3tuS2leOep8IUfXotS8R5XTTEsnTi0IUx7UzWz+2H/HYsp+A\nAD5Iu6Ar4ddsH8V8SB7sy6zkDTCFNpfkTZF65+kZhXhcCWYIhZhyYRSwdkjKSVbS\nlNBaYlXrwq8oNrkbfQGY+JrOCJp/KIKsL83fcsBqvQKBgQDPpO3UdbSPnbfynlcb\nORg89dJQNqrmG4mp5puPW9Aj2147U1GuMqbmk3XSLHgsAuzysobBxPrEJfpGDP3d\ni1UbF3wQQty8acSQafCYsoElc0qrpFzw4uU9zY6vYFdbSJf0Gte9KJeiVWCo8A7U\n8We3wDmsysycqjSDGi58Lsnx0wKBgQDHpnqp6kCcnX+sF1eWJxNxJXdIK/Nwfx4k\nlyQvK7UAIQLgJOWoW3vdsCWkjnY9IKsCH8Xx4+AoStb/CcGkIbZPGtbi9G3tvq/a\nUMZPyntIqVkgh90PKH98EHsXMYqXk3IH1jPN4jusZaE32gKZRKokT06kghK9p5SC\n5RdOc8bGTwKBgHbRy/5ttHsSJ3bAQNwlGceYa1bXUYgHbgk5Gv837Kz4FL4h+XWT\nKop7C0rPg5y7t9dRbWdoTo77pHF9ca/a0UKFd8reV+3BIGf7F2BplRlXFf2OOljl\nnYR2IhYdLR/hNILM8XMezVZpQLyrUfFsiotNhjNogRmNFCuJSdxp8cldAoGBAL29\njh4lrropRMj8dhURlfyWKsLAYl+rr63+pjjeROqWdPEon8pdB18spNm7OsvlXCBs\nqea1NreUSLehQhMGpwiO7WJMAp1L+Dx3P8FdIcVwjG/KL2DUkDQMRa9JOfnL+zdP\nb3RfaW7yN0GpQ4b+JuTTKl5V8BGmThIIPxokFekpAoGBAMkm0zYDF8bIK1ijDkV/\nf+QTwFxeMbdJMUQds+yTKza7WdkXBWdS7WbUEcNxy7oKGHiW+pnRKjkMDCFcYGT6\nM3Qjv9BgvLhchCKykHpUjynkEHBKAwfSYR+PPU1lH1Pj48RoyX7IZrVsstvNPEKD\ncc1cI+qI8GKcUAhg9g1S2rxO\n-----END PRIVATE KEY-----\n",
+  "client_email": "databasebot@oop-bot-479910.iam.gserviceaccount.com",
+  "client_email": "databasebot@oop-bot-479910.iam.gserviceaccount.com",
+  "client_id": "110979112990198076738",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/databasebot%40oop-bot-479910.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
